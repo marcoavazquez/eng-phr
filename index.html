@@ -10,16 +10,20 @@
 </head>
 <body>
   <header>
-    <form id="search-form" class="shadow">
-      <input type="search" name="search" placeholder="Search">
-      <button type="submit">🔍</button>
-    </form>
-    <form id="goto-form" class="shadow">
-      <input type="number" name="goto" placeholder="Go to #">
-      <button type="submit">➡️</button>
-    </form>
-    <a href="?resource=data">🔠</a>
-    <a href="?resource=numbers">🔢</a>
+    <nav>
+      <a href="?resource=data">Phrases</a>
+      <a href="?resource=numbers">Numbers</a>
+    </nav>
+    <div>
+      <form id="search-form" class="shadow">
+        <input type="search" name="search" placeholder="Search">
+        <button type="submit">🔍</button>
+      </form>
+      <form id="goto-form" class="shadow">
+        <input type="number" name="goto" placeholder="Go to #">
+        <button type="submit">➡️</button>
+      </form>
+    </div>
   </header>
   <main>
     <!-- <button id="btn-first" class="first">First</button> -->
